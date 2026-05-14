@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(circle at top left, rgba(214,173,85,.16), transparent 32%), #060606;
+  color: #f7f0df;
+}
+textarea, button, select { font: inherit; }
